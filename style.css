@@ -9,7 +9,16 @@ body {
 }
 
 .container {
+    border: 20px solid red;
+    height: 200px;
+    width: 300px;
+    /* padding-top: 100px;
+    padding-bottom: 100px; */
+    /* padding-left: 90px; */
     display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
     position: absolute;
     top: 300px;
     gap: 10px;
@@ -19,14 +28,14 @@ body {
     background-color: red;
     height: 30px;
     width: 30px;
-    border: 2px solid yellow;
+    border: 5px solid yellow;
 }
 
 .btn2 {
     background-color: blue;
     height: 30px;
     width: 30px;
-    border: 2px solid white;
+    border: 5gitpx solid white;
 }
 
 .zero {
