@@ -1,0 +1,38 @@
+body {
+    background-color: green;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.container {
+    display: flex;
+    position: absolute;
+    top: 300px;
+    gap: 10px;
+}
+
+.btn1 {
+    background-color: red;
+    height: 30px;
+    width: 30px;
+    border: 2px solid yellow;
+}
+
+.btn2 {
+    background-color: blue;
+    height: 30px;
+    width: 30px;
+    border: 2px solid white;
+}
+
+.zero {
+    font-size: 30px;
+    text-align: center;
+    height: 30px;
+    width: 30px;
+    color: violet;
+}
